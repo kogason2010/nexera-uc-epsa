@@ -13,6 +13,8 @@ system suitability test.
 
 - **Single file:** `index.html` (three.js r128 and its bloom passes load from cdnjs and jsDelivr).
 - **Demo mode:** press *Play demo* or the D key for a guided two-minute scroll.
+- **Loop** starts at the beginning and automatically repeats after the last chapter. Use the demo button or **D** to pause and resume. Scrolling pauses playback. Select **Loop** again or press **Esc** to stop.
+- **Calculator** accepts retention times above zero through six minutes, the programmed run length. Choose the detector that measured the time. Values beyond the 47–230 Å² standards are flagged as extrapolations. The fitted value can differ from a rounded literature value.
 - Companion sites: https://kogason2010.github.io/nexera-ic/ and https://kogason2010.github.io/nexera-ic-applications/
 
 ## Data and accuracy
